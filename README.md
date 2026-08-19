@@ -28,6 +28,9 @@ I run **Oráculo Analytics**, a data analytics & BI consultancy, and every proje
 | [**BikeStore SQL Analysis**](https://github.com/eleazarsoto/bikestore-sql-analysis) | Retail analysis across 9 relational tables — inventory vs. revenue imbalance across store locations |
 | [**Uber SQL Analysis**](https://github.com/eleazarsoto/uber-sql-analysis) | 150K ride bookings — data-quality fix (duplicate booking IDs), cancellation patterns, payment method analysis |
 | [**HR Attrition SQL Analysis**](https://github.com/eleazarsoto/hr-attrition-sql-analysis) | IBM's HR dataset — attrition drivers by role, overtime, stock options, and travel frequency |
+| [Coffee Shop Sales Dashboard](https://github.com/eleazarsoto/coffee-shop-dashboard) | Looker Studio dashboard connected to Google Sheets — calculated fields, adjusted time granularity, cross-filtering |
+| [Comercial y Logística Dashboard](https://github.com/eleazarsoto/comercial-logistica-dashboard) | 3-page Superstore Looker Studio dashboard — orders, financial, and customer reports across region/segment/category |
+| [Superstore Advanced Dashboard](https://github.com/eleazarsoto/superstore-advanced-dashboard) | Advanced Looker Studio techniques — calculated fields, period comparison, Sankey/Treemap/3D map, table joins without SQL |
 
 Every project ships with: documented SQL, a decision document translating findings into a business recommendation, and a plain-language summary for non-technical stakeholders.
 
@@ -59,6 +62,9 @@ Dirijo **Oráculo Analytics**, una consultoría de análisis de datos y BI, y ca
 | [**BikeStore SQL Analysis**](https://github.com/eleazarsoto/bikestore-sql-analysis) | Análisis de retail en 9 tablas relacionales — desbalance entre inventario e ingreso entre sedes |
 | [**Uber SQL Analysis**](https://github.com/eleazarsoto/uber-sql-analysis) | 150 mil reservas de viaje — corrección de calidad de datos (IDs duplicados), patrones de cancelación, análisis de métodos de pago |
 | [**HR Attrition SQL Analysis**](https://github.com/eleazarsoto/hr-attrition-sql-analysis) | Dataset de RH de IBM — factores de rotación por puesto, horas extra, opciones de compra de acciones y frecuencia de viaje |
+| [Coffee Shop Sales Dashboard](https://github.com/eleazarsoto/coffee-shop-dashboard) | Dashboard en Looker Studio conectado a Google Sheets — campos calculados, ajuste de granularidad temporal, filtrado cruzado |
+| [Comercial y Logística Dashboard](https://github.com/eleazarsoto/comercial-logistica-dashboard) | Dashboard de 3 páginas sobre dataset Superstore — reportes de órdenes, financiero y de clientes por región/segmento/categoría |
+| [Superstore Advanced Dashboard](https://github.com/eleazarsoto/superstore-advanced-dashboard) | Técnicas avanzadas de Looker Studio — campos calculados, comparación de períodos, Sankey/Treemap/mapa 3D, cruces de tablas sin SQL |
 
 Cada proyecto incluye: SQL documentado, un documento de decisión que traduce los hallazgos en una recomendación de negocio, y un resumen en lenguaje simple para lectores sin formación técnica.
 
