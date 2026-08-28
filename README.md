@@ -31,6 +31,7 @@ I run **Oráculo Analytics**, a data analytics & BI consultancy, and every proje
 | [Coffee Shop Sales Dashboard](https://github.com/eleazarsoto/coffee-shop-dashboard) | Looker Studio dashboard connected to Google Sheets — calculated fields, adjusted time granularity, cross-filtering |
 | [Comercial y Logística Dashboard](https://github.com/eleazarsoto/comercial-logistica-dashboard) | 3-page Superstore Looker Studio dashboard — orders, financial, and customer reports across region/segment/category |
 | [Superstore Advanced Dashboard](https://github.com/eleazarsoto/superstore-advanced-dashboard) | Advanced Looker Studio techniques — calculated fields, period comparison, Sankey/Treemap/3D map, table joins without SQL |
+| [Hotel Booking Demand — SQL & Python Analysis](https://github.com/eleazarsoto/Hotel-Booking-Demand) | Full-cycle analysis of 119K+ hotel bookings in SQL and Python, cross-validated — includes a documented 30x calculation error caught before it reached a business recommendation |
 
 Every project ships with: documented SQL, a decision document translating findings into a business recommendation, and a plain-language summary for non-technical stakeholders.
 
@@ -65,6 +66,7 @@ Dirijo **Oráculo Analytics**, una consultoría de análisis de datos y BI, y ca
 | [Coffee Shop Sales Dashboard](https://github.com/eleazarsoto/coffee-shop-dashboard) | Dashboard en Looker Studio conectado a Google Sheets — campos calculados, ajuste de granularidad temporal, filtrado cruzado |
 | [Comercial y Logística Dashboard](https://github.com/eleazarsoto/comercial-logistica-dashboard) | Dashboard de 3 páginas sobre dataset Superstore — reportes de órdenes, financiero y de clientes por región/segmento/categoría |
 | [Superstore Advanced Dashboard](https://github.com/eleazarsoto/superstore-advanced-dashboard) | Técnicas avanzadas de Looker Studio — campos calculados, comparación de períodos, Sankey/Treemap/mapa 3D, cruces de tablas sin SQL |
+ | [Hotel Booking Demand — Análisis SQL y Python](https://github.com/eleazarsoto/Hotel-Booking-Demand) | Análisis de ciclo completo de 119K+ reservas de hotel en SQL y Python, validado de forma cruzada — incluye un error de cálculo de 30x documentado y detectado antes de llegar a una recomendación de negocio |
 
 Cada proyecto incluye: SQL documentado, un documento de decisión que traduce los hallazgos en una recomendación de negocio, y un resumen en lenguaje simple para lectores sin formación técnica.
 
